@@ -1,0 +1,114 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site2.master.vb" Inherits="asp1.Site2" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+        .auto-style2 {
+            height: 50px;
+        }
+        .auto-style3 {
+            height: 50px;
+            width: 501px;
+        }
+        .auto-style4 {
+            width: 501px;
+        }
+        .auto-style5 {
+            height: 50px;
+            width: 500px;
+        }
+        .auto-style6 {
+            width: 500px;
+        }
+        .auto-style7 {
+            width: 501px;
+            height: 159px;
+        }
+        .auto-style8 {
+            width: 500px;
+            height: 159px;
+        }
+        .auto-style9 {
+            height: 159px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <table class="auto-style1">
+            <tr>
+                <td class="auto-style3"></td>
+                <td class="auto-style5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; STUDENT HOME AREA</td>
+                <td class="auto-style2"></td>
+            </tr>
+            <tr>
+                <td class="auto-style4">WELCOME Lable</td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4">
+                    <asp:LinkButton ID="LinkButton1" runat="server">Logout</asp:LinkButton>
+                </td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style7">
+                    <asp:Image ID="Image1" runat="server" />
+                </td>
+                <td class="auto-style8"></td>
+                <td class="auto-style9"></td>
+            </tr>
+            <tr>
+                <td class="auto-style4">
+                    <asp:LinkButton ID="LinkButton2" runat="server">List of cource</asp:LinkButton>
+                </td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4">
+                    <asp:LinkButton ID="LinkButton3" runat="server">Subject</asp:LinkButton>
+                </td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4">
+                    <asp:LinkButton ID="LinkButton4" runat="server">Upload Photos</asp:LinkButton>
+                </td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4">&nbsp;</td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4">&nbsp;</td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4">&nbsp;</td>
+                <td class="auto-style6">&nbsp;</td>
+                <td>&nbsp;</td>
+            </tr>
+        </table>
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

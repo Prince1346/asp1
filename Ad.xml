@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisement>
+	<Ad>
+		<Imageurl>msu-baroda.png</Imageurl>
+		<Navigateurl>https://google.com</Navigateurl>
+		<AlternateText>Data Set</AlternateText>
+		<Keywords>Data Set</Keywords>
+		<Impression>1</Impression>
+	</Ad>
+	<Ad>
+		<Imageurl>msu-baroda.png</Imageurl>
+		<Navigateurl>https://google.com</Navigateurl>
+		<AlternateText>Data Set</AlternateText>
+		<Keywords>Data Set</Keywords>
+		<Impression>1</Impression>
+	</Ad>
+</Advertisement>

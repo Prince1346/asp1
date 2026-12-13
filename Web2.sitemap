@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+  <siteMapNode url="ListofCourses.aspx" title="ListofCourses"  description="ListofCourses">
+    <siteMapNode url="Subject.aspx" title="Subject"  description="Subject" />
+    <siteMapNode url="UploadPhotos.aspx" title="UploadPhotos"  description="UploadPhotos" />
+	  <siteMapNode url="StudentHome.aspx.aspx" title="StudentHome"  description="StudentHome" />
+  </siteMapNode>
+</siteMap>

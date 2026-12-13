@@ -1,0 +1,84 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="StudentHome.master.vb" Inherits="asp1.StudentHome" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }s
+        .auto-style2 {
+            width: 183px;
+        }
+        .auto-style3 {
+            width: 28%;
+        }
+        .auto-style4 {
+            width: 12%;
+        }
+        .auto-style5 {
+            width: 65%;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server" style="background-color: #00FFFF">
+    
+        <table class="auto-style1">
+            <tr>
+                <td colspan="2" style="font-family: 'Arial Black'; color: #FF0000; font-size: xx-large; background-color: #00FFFF;">&nbsp; STUDENT HOME&nbsp;AREA<br />
+                </td>
+               
+            </tr>
+            <tr>
+                <td class="auto-style4" style="background-color: #00FFFF">
+                    <asp:Label ID="Label1" runat="server" Text="WLC Label"></asp:Label>
+                </td>
+                <td colspan="3" rowspan="4" style="background-color: #00FFFF">   <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div></td>
+            </tr>
+            <tr>
+                <td class="auto-style4" style="background-color: #00FFFF">
+                    <asp:LinkButton ID="LinkButton1" runat="server">LOGOUT</asp:LinkButton>
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style4" style="background-color: #00FFFF">
+                    <asp:ImageButton ID="ImageButton1" runat="server" style="height: 16px" />
+                    <br />
+                    <br />
+                    <br />
+                    <br />
+                    <br />
+                    <br />
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style4" style="background-color: #00FFFF">
+                    <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/ListofCourses.aspx">LIST OF COURSES</asp:HyperLink>
+                    <br />
+                    <br />
+                    <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Subjects.aspx">SUBJECT</asp:HyperLink>
+                    <br />
+                    <br />
+                    <asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/UploadPhotoes.aspx">UPLOADFILES</asp:HyperLink>
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style4" style="background-color: #00FFFF">&nbsp;</td>
+                <td colspan="2" style="background-color: #00FFFF">&nbsp;</td>
+                <td style="background-color: #00FFFF" class="auto-style5">&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="auto-style4" style="background-color: #00FFFF">&nbsp;</td>
+                
+                <td style="background-color: #00FFFF" class="auto-style3">&COPY;Copyright Reserved(Prince)</td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

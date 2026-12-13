@@ -1,0 +1,94 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site1.master.vb" Inherits="asp1.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css" aria-atomic="True">
+        .auto-style1 {
+            width: 100%;
+        }
+        .auto-style8 {
+            width: 648px;
+            height: 136px;
+        }
+        .auto-style11 {
+            width: 648px;
+            height: 168px;
+        }
+        .auto-style13 {
+            width: 648px;
+            height: 215px;
+        }
+        .auto-style14 {
+            width: 134px;
+            height: 215px;
+        }
+        .auto-style15 {
+            width: 134px;
+            height: 136px;
+        }
+        .auto-style16 {
+            width: 134px;
+            height: 168px;
+        }
+    </style>
+</head>
+<body style="width: 2088px; height: 592px">
+    <form id="form1" runat="server">
+        <table class="auto-style1" style="background-color: #00FFFF">
+            <tr>
+                <td class="auto-style14">
+                    <asp:Image ID="Image1" runat="server" Height="204px" Width="256px" ImageUrl="~/images/Msu_baroda_logo.png" BackColor="Yellow" />
+                </td>
+                <td class="auto-style13" style="font-size: xx-large; font-family: 'Arial Black'; color: #FF0000;">
+                    THE MAHARAJA SAYAJIRAO UNIVERSITY OF BARODA</td>
+                <td>
+
+                </td>
+               
+            </tr>
+            <tr>
+                <td class="auto-style15">
+                    <asp:Calendar ID="Calendar1" runat="server" CellPadding="1"></asp:Calendar>
+                </td>
+                <td class="auto-style8">
+                    <asp:SiteMapPath ID="SiteMapPath1" runat="server">
+                    </asp:SiteMapPath>
+                </td>
+                               <td>
+
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style16">
+                    <asp:TreeView ID="TreeView1" runat="server" DataSourceID="SiteMapDataSource1" ForeColor="#0000CC">
+                    </asp:TreeView>
+                    <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" />
+                </td>
+                <td class="auto-style11">
+                      <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+               
+            </asp:ContentPlaceHolder>
+       
+                      </div>
+
+                </td>
+            </tr>
+           <tr>
+               <td>
+                     <td style="background-color: #00FFFF" class="auto-style3">&COPY;Copyright Reserved(Prince)</td>
+
+               </td>
+               <td>
+                                  </td>
+           </tr>
+        </table>
+      
+    </form>
+</body>
+</html>

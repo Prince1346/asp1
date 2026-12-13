@@ -1,0 +1,1 @@
+﻿<%@ Master Language="VB" MasterPageFile="~/NestedMasterPage1.master" AutoEventWireup="false" CodeBehind="asp2.master.vb" Inherits="asp1.asp2" %>

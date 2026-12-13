@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+<siteMapNode url="index.aspx" title="index"  description="index">
+<siteMapNode url="contactus.aspx" title="Contactus"  description="Contactus" />
+<siteMapNode url="aboutus.aspx" title="Aboutus"  description="Aboutus" />
+<siteMapNode url="feedback.aspx" title="Feedback"  description="Feedback" />
+<siteMapNode url="registration.aspx" title="Registration"  description="Registration"/>
+<siteMapNode url="login.aspx" title="login"  description="login"/>
+</siteMapNode>
+</siteMap>
